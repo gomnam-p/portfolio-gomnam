@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گمنام | فول استک دولوپر</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <!-- صفحه آغازین / اینترو بسم الله الرحمن الرحیم -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="bismillah-text">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</h1>
+            <div class="intro-line"></div>
+        </div>
+    </div>
+
+    <!-- پس‌زمینه ماتریکسی -->
+    <div class="matrix-bg" id="matrixBg"></div>
+
+    <!-- هدر و منو -->
+    <header>
+        <div class="logo">GOMNAM_<span class="blink">|</span></div>
+        <nav>
+            <a href="#about">درباره من</a>
+            <a href="#terminal-section">ترمینال</a>
+            <a href="#skills">مهارت‌ها</a>
+            <a href="#sandbox-section">ابزار امنیتی</a>
+            <a href="#projects">پروژه‌ها</a>
+            <a href="#contact">ارتباط</a>
+            <a href="#admin-preview" class="admin-nav-link">پنل مدیریت</a>
+        </nav>
+    </header>
+
+    <!-- بخش خانه / خوش‌آمدگویی -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="neon-text">سلام، من <span class="glitch" data-text="گمنام">گمنام</span> هستم</h1>
+            <h2>یک <span id="typewriter"></span></h2>
+            <p class="bio">معمار کدهای پشت پرده، مسلط به توسعه سمت سرور و طراحی رابط‌های کاربری مدرن. تحت عنایت اهل‌بیت (ع)، ایده‌ها را به الگوریتم‌های مقیاس‌پذیر و سیستم‌های امن تبدیل می‌کنم.</p>
+            <a href="#projects" class="neon-btn">مشاهده پروژه‌ها</a>
+        </div>
+        <div class="hero-avatar">
+            <div class="avatar-glow">
+                <img src="avatar.png" alt="Gomnam Avatar" onerror="this.src='avatar.jpg'">
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ۱: ترمینال تعاملی لینوکس -->
+    <section id="terminal-section">
+        <h2 class="section-title neon-text">هسته شبیه‌ساز ترمینال (تعاملی)</h2>
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="btn-close"></span>
+                    <span class="btn-minimize"></span>
+                    <span class="btn-maximize"></span>
+                </div>
+                <div class="terminal-title">gomnam@cyber-root:~</div>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+                <div class="terminal-line">برای مشاهده دستورات در دسترس، کلمه <span style="color: #39FF14; font-weight: bold;">help</span> را تایپ کرده و Enter بزنید.</div>
+                <div class="terminal-output-area" id="terminalOutput"></div>
+                <div class="terminal-input-line">
+                    <span class="terminal-prompt">root@gomnam:~#</span>
+                    <input type="text" id="terminalInput" autofocus autocomplete="off" spellcheck="false">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش مهارت‌ها -->
+    <section id="skills">
+        <h2 class="section-title neon-text">تخصص‌های من</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <div class="skill-info"><span>HTML</span><span>10 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 100%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Python</span><span>9.8 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 98%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>PHP</span><span>9.8 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 98%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>CSS</span><span>9.5 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 95%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Django</span><span>9.2 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 92%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Git</span><span>9 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Java</span><span>8 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Node.js</span><span>7 / 10</span></div>
+                <div class="bar"><div class="progress" style="width: 70%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ۲: ابزار آنلاین تستر و رمزنگار کدهای سرور (Developer Sandbox) -->
+    <section id="sandbox-section">
+        <h2 class="section-title neon-text">ابزار آنلاین رمزنگاری هَش (Crypto Sandbox)</h2>
+        <div class="sandbox-container">
+            <p style="margin-bottom: 20px; color: #aaa;">متن یا کدهای خود را وارد کنید تا شبیه‌ساز الگوریتم سروری آن را به صورت نئونی هش و رمزنگاری کند.</p>
+            <div class="sandbox-ui">
+                <textarea id="sandboxInput" placeholder="کد یا متن خام را اینجا بنویسید..."></textarea>
+                <button class="neon-btn" onclick="runCryptoSandbox()">اجرای الگوریتم رمزنگاری</button>
+                <div class="sandbox-result" id="sandboxResult">در انتظار ورود داده برای تحلیل...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش پروژه‌ها -->
+    <section id="projects">
+        <h2 class="section-title neon-text">پروژه‌های اخیر</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>سیستم چت امن نئونی (CyberChat)</h3>
+                <p>یک پلتفرم چت بی‌نام و نشان و سرتاسر رمزنگاری شده که با معماری Django Channels برای ارتباطات آنی پیاده‌سازی شده است.</p>
+                <div class="tech-tags"><span>Django</span><span>Python</span><span>JS</span></div>
+            </div>
+            <div class="project-card">
+                <h3>موتور تحلیل هوشمند لاگ‌ها (LogPulse)</h3>
+                <p>ابزاری پیشرفته برای مانیتورینگ و پردازش سریع خطاهای سرور به کمک جاوا و پایتون.</p>
+                <div class="tech-tags"><span>Java</span><span>Python</span><span>Git</span></div>
+            </div>
+            <div class="project-card">
+                <h3>سایت شخصی سایبرپانک (Core Portfolio)</h3>
+                <p>همین وب‌سایت مدرن و فوق‌العاده با انیمیشن‌های شدید نئونی، طراحی شیشه‌ای و متبرک به آغاز الهی.</p>
+                <div class="tech-tags"><span>HTML</span><span>CSS</span><span>Node.js</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ۳: پیش‌نمایش گرافیکی پنل مدیریت اختصاصی (Custom Admin Dashboard) -->
+    <section id="admin-preview">
+        <h2 class="section-title neon-text">رابط پنل مدیریت اختصاصی سرور (GOMNAM Control Panel)</h2>
+        <div class="admin-dashboard-mock">
+            <div class="sidebar-mock">
+                <div class="side-item active">داشبورد اصلی</div>
+                <div class="side-item">مدیریت پروژه‌ها</div>
+                <div class="side-item">آمار ترافیک سرور</div>
+                <div class="side-item">پیام‌های کارفرما</div>
+                <div class="side-item">تنظیمات هسته</div>
+            </div>
+            <div class="main-dashboard-mock">
+                <div class="stats-grid-mock">
+                    <div class="stat-card-mock"><h4>درخواست‌های API امروز</h4><p class="neon-text" style="font-size: 24px;">۱,۴۲۰</p></div>
+                    <div class="stat-card-mock"><h4>وضعیت پایداری سرور</h4><p style="color: #39FF14; font-size: 24px;">99.9% (OK)</p></div>
+                    <div class="stat-card-mock"><h4>پیام‌های دریافتی</h4><p class="neon-text" style="font-size: 24px;">۱۲</p></div>
+                </div>
+                <div class="console-log-mock">
+                    <div style="color:#555;">[SYSTEM LOGS]: Monitoring core status...</div>
+                    <div style="color:#39FF14;">[DJANGO]: Server compiled successfully. DB connection active.</div>
+                    <div style="color:#e0a800;">[GIT]: 3 commits pushed to main branch.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش راه‌های ارتباطی -->
+    <section id="contact">
+        <h2 class="neon-text">اتصال به شبکه ارتباطی</h2>
+        <div class="contact-links">
+            <a href="#" class="contact-btn">Telegram</a>
+            <a href="#" class="contact-btn">GitHub</a>
+            <a href="#" class="contact-btn">Bale</a>
+            <a href="#" class="contact-btn">Karlancer</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 گمنام. یا علی مدد.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
